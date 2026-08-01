@@ -1,6 +1,6 @@
 from meshmerize import Meshmerize
 
-mesher = Meshmerize('geom/test_geom.stp')
+mesher = Meshmerize('geom/cube.stl')
 
 # settings
 mesher.max_nodes = 5000
