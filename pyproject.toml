@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meshmerize"
+version = "0.1.0"
+description = "Python library built on top of Gmsh that generates tetrahedral volumetric meshes from STL and STEP geometries through a simple, fully object-oriented interface."
+readme = "README.md"
+license = { file = "LICENSE" }
+
+authors = [
+    { name = "Philippe Brunier" }
+]
+
+keywords = [
+    "mesh",
+    "meshing",
+    "gmsh",
+    "tetrahedral",
+    "finite-elements",
+    "fem",
+    "stl",
+    "step"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+
+requires-python = ">=3.10"
+
+dependencies = [
+    "gmsh>=4.11",
+    "numpy>=1.24",
+    "meshio>=5.3",
+    "trimesh>=4.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/<username>/Meshmerize"
+Documentation = "https://github.com/<username>/Meshmerize"
+Repository = "https://github.com/<username>/Meshmerize"
+Issues = "https://github.com/<username>/Meshmerize/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "ruff",
+    "build",
+    "twine",
+]
